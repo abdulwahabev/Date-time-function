@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS class-6</title>
+    <!-- boootstrap 5 css link -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg" style="background-color: #6A66A3;">
+            <div class="container-fluid justify-content-between">
+                <a class="navbar-brand text-white" href="#" style="margin-left: 150px; font-weight: bold;">Chapter
+                    31 - 38</a>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <form class="d-flex ms-auto" role="search">
+                        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                        <button class="btn btn-success" style="color: white;" type="submit">Search</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- navbar -->
+        <div class="heading text-center pt-3">
+            <p style="font-weight: 500; font-size: 18px;">Chapter # 31 - 38 | Date and Time, Functions: Passing them data and get data from them</p>
+        </div>
+
+        <!-- draw a line below navbar -->
+        <div class="container" style="width:100%; height:1px; background:rgb(0, 0, 0);"></div>
+        <br>
+
+        <div class="container mt-4">
+
+            <div class="row align-items-center">
+
+                <!-- Left side -->
+                <div class="col-md-6">
+                    <h3 class="text-center">Input</h3>
+                    <div class="border rounded" style="padding: 20px;">
+                        <div class="input-group">
+                            <input id="textInput" type="datetime-local" class="form-control" placeholder="Type your text here">
+                            <button class="btn btn-primary" id="clearButton">Clear</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Container -->
+                <div class="col-md-6">
+                    <h3 class="text-center" id="outputInput">Original String</h3>
+                    <div id="originalString" class="border rounded p-2 text-white" style="background-color: #6A66A3;">
+                        <h3 class="p-2 text-center">Inroduction basic math</h3>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        </div>
+
+        <div class="container mt-5">
+
+            <div class="row align-items-center">
+
+                <!-- Left side -->
+                <div class="col-md-7">
+                    <h3 class="text-center">Buttons</h3>
+                    <div class="border rounded p-3">
+                        <div class="text-center">
+                            <button class="btn btn-danger mb-1" id="getNameToday" style="width: 270px;">Get Name of Today</button>
+                            <button class="btn btn-danger mb-1" id="passDayFromBorn" style="width: 270px;">Calculate Days Passed since I born</button>
+                            <button class="btn btn-danger mb-1" id="nextBirthday" style="width: 270px;">When is your next Bithday?</button>
+                            <button class="btn btn-danger mb-1" id="greetUser" style="width: 270px;">Greet User</button>
+                            <button class="btn btn-danger mb-1" id="telTime1" style="width: 270px;">Tell Time 1</button>
+                            <button class="btn btn-danger mb-1" id="telTime2" style="width: 270px;">Tell Time 2</button>
+                            <button class="btn btn-danger mb-1" id="telTime3" style="width: 270px;">Tell Time 3</button>
+                            <button class="btn btn-danger mb-1" id="clculateTax" style="width: 270px;">Calculate Tax</button>
+                            <button class="btn btn-danger mb-1" id="totalCalculate" style="width: 270px;">Calculate Total = Price + Tax</button>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Container -->
+                <div class="col-md-5">
+                    <h3 class="text-center mt-5">Output / Result</h3>
+                    <div id="outputResult" class="border rounded" style="min-height:240px;">
+                    </div>
+                    <div class="btn_output text-center">
+                        <button class="btn btn-secondary mt-2" id="clearOutput">Clear Output</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        <br><br>
+
+    </main>
+
+    <footer>
+        <p class="py-2 text-center text-white mb-0" style="font-weight: bold; background-color:#6A66A3;">
+            &copy 2025; All Right Reserved.
+        </p>
+    </footer>
+
+
+    <!-- bootstrap 5 js  -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- link script custom -->
+    <script src="./script.js"></script>
+</body>
+
+</html>
